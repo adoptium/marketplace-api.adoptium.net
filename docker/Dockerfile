@@ -4,7 +4,7 @@ FROM eclipse-temurin:25-jammy as build
 
 
 RUN     apt-get update && \
-        apt-get install -y --no-install-recommends libcurl4 && \
+        apt-get install -y --no-install-recommends libcurl4 curl && \
         rm -rf /var/lib/apt/lists/* && \
         mkdir /tmp/build
 
